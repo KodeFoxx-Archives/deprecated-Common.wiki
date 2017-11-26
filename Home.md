@@ -1,2 +1,2 @@
 - Defensive coding
-  - Possible of T
+  - [Possible of T (coding without null)](https://github.com/KodeFoxx/Common/wiki/Defensive-coding:-Possible-of-T)
