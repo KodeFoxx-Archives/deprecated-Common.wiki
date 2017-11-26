@@ -1,2 +1,2 @@
 - Defensive coding
-  - Possible<T>
+  - Possible of T
