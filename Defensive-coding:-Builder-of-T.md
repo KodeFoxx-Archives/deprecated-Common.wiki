@@ -39,8 +39,7 @@ public class FakeObjectBuilder : Builder<FakeObject, FakeObjectBuilder>
                      .Build();
     ```
 
-   - 
-_This will create an object that contains the value `0` for the property `PrivateSetterInt64`, and the value `I'm building objects` for the property `String` on `FakeObject`_
+   - _This will create an object that contains the value `0` for the property `PrivateSetterInt64`, and the value `I'm building objects` for the property `String` on `FakeObject`_
     ```
     var builder = new FakeObjectBuilder();
     var fakeObject = builder
