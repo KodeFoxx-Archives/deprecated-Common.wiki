@@ -1,4 +1,4 @@
-# Possible of T
+# `Possible<T>`
 Provides a type `Possible<T>` that abstracts away `null`.
 
 ## Examples
