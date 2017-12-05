@@ -10,4 +10,4 @@
 
 ### Randomization (`Kf.Common.Randomization`)
 #### Topics in randomization
-- [`IRandom<T>`](https://github.com/KodeFoxx/Common/wiki/Randomization:-IRandom-of-T)
+- [`IRandom<T>` (making your code more testable with abstracting away `System.Random`)](https://github.com/KodeFoxx/Common/wiki/Randomization:-IRandom-of-T)
