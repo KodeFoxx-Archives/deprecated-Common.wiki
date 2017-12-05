@@ -1,3 +1,13 @@
 # Documentation
-- Defensive coding (`Kf.Common.Defensive`)
-  - [Possible of T (coding without null)](https://github.com/KodeFoxx/Common/wiki/Defensive-coding:-Possible-of-T)
+### Comparison (`Kf.Common.Comparison`)
+#### Topics in comparison
+- [`IRange<T>`](https://github.com/KodeFoxx/Common/wiki/Comparison:-IRange-of-T)
+
+### Defensive coding (`Kf.Common.Defensive`)
+#### Topics in defensive coding
+- [`Possible<T>` (coding without null)](https://github.com/KodeFoxx/Common/wiki/Defensive-coding:-Possible-of-T)
+- [`Builder<T>` (basic object builder)](https://github.com/KodeFoxx/Common/wiki/Defensive-coding:-Builder-of-T)
+
+### Randomization (`Kf.Common.Randomization`)
+#### Topics in randomization
+- [`IRandom<T>`](https://github.com/KodeFoxx/Common/wiki/Randomization:-IRandom-of-T)
